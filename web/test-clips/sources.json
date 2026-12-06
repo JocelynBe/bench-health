@@ -1,0 +1,13 @@
+[
+  { "file": "sit_to_stand/angled-right-01.mp4", "drive_id": "1-5hSaHhvT4MKGZEk6W3Mh8i34dEY9SEg", "duration": 14.5, "reps": 4, "view": "angled_45", "facing": "right" },
+  { "file": "sit_to_stand/angled-left-02.mp4", "drive_id": "1-xUEXnWTOWFDQDnxSh50OZFhpuhHm2Pz", "reps": 5, "view": "angled_45", "facing": "left" },
+  { "file": "sit_to_stand/front-right-03.mp4", "drive_id": "12dxvATcKkP8ZLWWzqsmQ69o_CniWaTXQ", "reps": 5, "view": "front", "facing": "right" },
+  { "file": "sit_to_stand/angled-left-04.mp4", "drive_id": "13KQb-R8Sc3Ie__foknppfTQUtV_eVoW4", "reps": 5, "view": "angled_45", "facing": "left" },
+  { "file": "sit_to_stand/angled-right-05.mp4", "drive_id": "13QN9DBXLQBzS3iyVPV6iXom5x-R-5M3v", "reps": 5, "view": "angled_45", "facing": "right" },
+  { "file": "sit_to_stand/front-left-06.mp4", "drive_id": "16YssMkxYBIN4E6p1GvVzZYUoK5usgJ_m", "reps": 5, "view": "front", "facing": "left" },
+  { "file": "sit_to_stand/angled-right-07.mp4", "drive_id": "1DNYwYvYqCahjrprq_7tVjR4mpA31Bfha", "reps": 5, "view": "angled_45", "facing": "right" },
+  { "file": "sit_to_stand/front-right-08.mp4", "drive_id": "1DQUaaj4akorx0EQAFM9x4x6NyNqs3L24", "reps": 5, "view": "front", "facing": "right" },
+  { "file": "sit_to_stand/angled-right-09.mp4", "drive_id": "1E0oEol6mBTqJWGHytTbqQWqS9ojSBPxF", "reps": 5, "view": "angled_45", "facing": "right" },
+  { "file": "sit_to_stand/side-right-10.mp4", "drive_id": "1Fqxy73ALs1zClxBUjSAnwCWmo6HKXZRo", "duration": 14.5, "reps": 4, "view": "side", "facing": "right" },
+  { "file": "sit_to_stand/angled-right-11-feet-cut.mp4", "drive_id": "1E0oEol6mBTqJWGHytTbqQWqS9ojSBPxF", "crop_bottom": 0.2, "reps": 5, "view": "angled_45", "facing": "right", "whole_body_visible": false }
+]

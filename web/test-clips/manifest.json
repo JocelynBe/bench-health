@@ -1,0 +1,134 @@
+[
+  {
+    "file": "sit_to_stand/angled-right-01.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "angled_45",
+    "facing": "right",
+    "reps": 4,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 1-5hSaHhvT4MKGZEk6W3Mh8i34dEY9SEg)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/angled-left-02.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "angled_45",
+    "facing": "left",
+    "reps": 5,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 1-xUEXnWTOWFDQDnxSh50OZFhpuhHm2Pz)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/front-right-03.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "front",
+    "facing": "right",
+    "reps": 5,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 12dxvATcKkP8ZLWWzqsmQ69o_CniWaTXQ)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/angled-left-04.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "angled_45",
+    "facing": "left",
+    "reps": 5,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 13KQb-R8Sc3Ie__foknppfTQUtV_eVoW4)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/angled-right-05.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "angled_45",
+    "facing": "right",
+    "reps": 5,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 13QN9DBXLQBzS3iyVPV6iXom5x-R-5M3v)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/front-left-06.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "front",
+    "facing": "left",
+    "reps": 5,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 16YssMkxYBIN4E6p1GvVzZYUoK5usgJ_m)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/angled-right-07.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "angled_45",
+    "facing": "right",
+    "reps": 5,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 1DNYwYvYqCahjrprq_7tVjR4mpA31Bfha)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/front-right-08.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "front",
+    "facing": "right",
+    "reps": 5,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 1DQUaaj4akorx0EQAFM9x4x6NyNqs3L24)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/angled-right-09.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "angled_45",
+    "facing": "right",
+    "reps": 5,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 1E0oEol6mBTqJWGHytTbqQWqS9ojSBPxF)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/side-right-10.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "side",
+    "facing": "right",
+    "reps": 4,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 1Fqxy73ALs1zClxBUjSAnwCWmo6HKXZRo)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "sit_to_stand/angled-right-11-feet-cut.mp4",
+    "exercise_id": "sit_to_stand",
+    "view": "angled_45",
+    "facing": "right",
+    "reps": 5,
+    "faults": [],
+    "whole_body_visible": false,
+    "source": "Stanford sit2stand study videos, https://github.com/stanfordnmbl/sit2stand-analysis (Drive file 1E0oEol6mBTqJWGHytTbqQWqS9ojSBPxF)",
+    "license": "No explicit license. Published as public study data (Boswell et al., npj Digital Medicine 2023)."
+  },
+  {
+    "file": "mini_squat/front-01.mp4",
+    "exercise_id": "mini_squat",
+    "view": "front",
+    "facing": "right",
+    "reps": 4,
+    "faults": [],
+    "whole_body_visible": true,
+    "source": "Hugging Face dataset EdgeVLM-Labs/physio-exercise-videos, exercise_videos.tar, E11/4_E11_1.MOV. Full-depth squats, not mini squats.",
+    "license": "No license stated on the dataset page."
+  }
+]
